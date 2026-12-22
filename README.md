@@ -1,5 +1,6 @@
 # Unbounce Coupon Code: Get Up to 35% Discount + Free Trial
 
+
 *Last updated: December 2026*
 
 You can cut up to $1,045.80 off your first year of Unbounce, and you don't need to type in a thing. The best Unbounce coupon code right now is a partner link that gives new customers a 35% discount on annual plans or a 20% discount on the first 3 months of a monthly plan.
